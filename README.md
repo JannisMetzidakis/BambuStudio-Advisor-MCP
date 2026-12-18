@@ -250,14 +250,14 @@ would otherwise share Bambu Studio's temporary files.
 `apt install uv` or the [official installer](https://docs.astral.sh/uv/getting-started/installation/)):
 
 ```text
-/plugin marketplace add janmetz76-byte/BambuStudio-Advisor-MCP
+/plugin marketplace add JannisMetzidakis/BambuStudio-Advisor-MCP
 /plugin install bambu-studio-advisor@bambu-studio-advisor
 ```
 
 **Option B (manual)**:
 
 ```bash
-git clone https://github.com/janmetz76-byte/BambuStudio-Advisor-MCP.git ~/.local/share/BambuStudio-Advisor-MCP
+git clone https://github.com/JannisMetzidakis/BambuStudio-Advisor-MCP.git ~/.local/share/BambuStudio-Advisor-MCP
 cd ~/.local/share/BambuStudio-Advisor-MCP
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
